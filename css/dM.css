@@ -1,0 +1,379 @@
+/* general layout*/
+body {
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	font-family: verdana, lucida, arial, helvetica, sans-serif;
+	font-size: 11px;
+	line-height: 17px;
+	color: #222222;
+}
+img {
+	border: 0;
+}
+p {
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+UL {list-style:url(../images/bullet_red.gif) }
+
+.nav {
+color: #cccccc;
+}
+
+/* HOME-------------------------------------------------------*/
+
+.bkgImage {
+	background-color: #000000;
+	background-image: url(../images/homeImage.gif);
+	background-repeat: no-repeat;
+}
+/*home page headers*/
+.hmpub{
+background:#cc0000;
+color: white;
+font-size: 12px;
+font-weight: bold;
+padding: 6px;
+}
+.hmothers{
+color: #999999;
+font-size: 12px;
+font-weight: bold;
+padding: 6px;
+}
+.hmothers2{
+color: #999999;
+font-size: 12px;
+font-weight: bold;
+}
+.hmtxt {
+line-height: 13px;
+padding-left: 6px;
+padding-right: 6px;
+font-size: 10px;
+}
+.hmtxtsmall {
+line-height: 13px;
+padding-left: 6px;
+padding-right: 6px;
+font-size: 9px;
+}
+/*home white on black*/
+.white11 {
+	font-size: 11px;
+	color: #FFFFFF;
+	line-height: 19px;
+}
+.blue {
+color: #90CAFC;
+font-weight: bold;
+}
+
+.hmheader {	
+font-size: 15px;
+font-weight: bold;
+}
+
+/* stuff for internal pages -----------------------------------*/
+
+/*sec page headers*/
+.headerImage {
+	background-color: #000000;
+	background-image: url(../images/headerImage.jpg);
+	background-repeat: no-repeat;
+}
+
+.h1{
+padding-left: 154px;
+font-size: 16px;
+color: white;
+font-weight: bold;letter-spacing:1px;
+}
+
+.h2{
+padding-left: 154px;
+font-size: 13px;
+color: white;
+font-weight: bold;
+}
+
+.subhead{
+padding-left: 154px;
+font-size: 12px;
+color: #727272;
+letter-spacing:2px;
+font-weight: bold;
+padding-top: 2px;
+padding-bottom: 2px;
+}
+.subhead2{
+font-size: 12px;
+color: #727272;
+letter-spacing:2px;
+font-weight: bold;
+padding-top: 2px;
+padding-bottom: 2px;
+}
+.caption{
+color: #666666;
+line-height: 12px;
+padding-top: 5px;
+padding-bottom: 10px;
+padding-left: 10px;
+}
+
+/*locator*/
+.locator {
+font-size: 9px;
+color: #777777;
+padding-left: 154px;
+}
+/*copyright*/
+.copy{
+font-size: 9px;
+line-height: 12px;
+color: #777777;
+padding-left: 154px;
+padding-top: 5px;
+}
+
+
+.thirdheader{
+font-size: 13px;
+font-weight: bold;
+}
+
+.fourthheader{
+font-size: 12px;
+font-weight: bold;
+color: black;
+
+}
+
+
+.spacerV {
+	background-color: #CCCCCC;
+	background-image: url(../images/spacerCCCCCC.gif);
+	background-repeat: repeat-y;
+	background-position: left top;
+}
+.spacerH {
+	background-color: #CCCCCC;
+	background-image: url(../images/spacerCCCCCC.gif);
+	background-repeat: repeat-x;
+	background-position: left top;
+}
+.spacergreyline {
+	background-color: #CCCCCC;
+	background-image: url(../images/greyline.gif);
+	background-repeat: repeat-x;
+	background-position: left top;
+}
+.spacerHw {
+	background-color: #FFFFFF;
+	background-image: url(../images/spacerFFFFFF.gif);
+	background-repeat: repeat-x;
+	background-position: left top;
+}
+.spacerVw {
+	background-color: #FFFFFF;
+	background-image: url(../images/spacerFFFFFF.gif);
+	background-repeat: repeat-y;
+	background-position: left top;
+}
+
+/*LINKS------------------------------------------------------- */
+/*default */
+a:link, a:visited {
+	font-weight: bold;
+	text-decoration: none;
+	color: #cc0000;
+	}
+	
+
+a:hover, a:active {
+	text-decoration: underline; 
+	background-color: transparent;
+	color: #cc0000;} 
+	
+	
+	/*white bold links */
+a.white:link, a.white:visited {
+	font-weight: bold;
+	text-decoration: none;
+	color: white;
+	}
+
+a.white:hover, a.white:active {
+	text-decoration: underline;
+	background-color: transparent;
+	color: #white;
+	} 
+		
+	/*grey bold links */
+a.grey:link, a.grey:visited {
+	font-weight: bold;
+	text-decoration: none;
+	color: #666666;
+	}
+
+a.grey:hover, a.grey:active {
+	text-decoration: none;
+	color: #000000;
+	} 
+	
+	/*hm page smaller links */
+a.smalink:link, a.smalink:visited {
+	font-weight: bold;
+	text-decoration: none;
+	color: #cc0000;
+	font-size: 9px;
+	}
+
+a.smalink:hover, a.smalink:active {
+	text-decoration: underline; 
+	background-color: transparent;
+	color: #cc0000;} 
+		
+	/*research topics  links */
+a.topics:link, a.topics:visited {
+	font-weight: bold;
+	text-decoration: none;
+	color: #cc0000;
+	font-size: 10px;
+	}
+a.topics:visited {
+color: #660000;
+}	
+a.topics:hover, a.topics:active {
+	text-decoration: none;
+	text-decoration: underline; 
+	background-color: transparent;
+	} 
+	
+	/*locator bar links */
+a.loc:link, a.loc:visited {
+	font-weight: normal;
+	text-decoration: none;
+	color: #666666;
+	}
+
+a.loc:hover, a.loc:active {
+	text-decoration: underline;
+	color: #000000;
+	} 	
+	
+/*SUBNAV STUFF*/	
+.aboutsubnav{
+	padding-left: 0px;
+	
+}	
+.aboutsubnav2{
+	padding-left: 0px;
+	text-align: right;
+}	
+.on {
+color: #cc0000;
+}
+	
+/*subnav links */
+a.subnav:link, a.subnav:visited {
+	font-weight: normal;
+	font-size: 10px;
+	text-decoration: none;
+	text-transform: uppercase;
+	color: #666666;
+	padding-left: 18px;
+	letter-spacing: 1px;
+	}
+
+a.subnav:hover, a.subnav:active {
+	text-decoration: none;
+	color: #cc0000;
+	} 
+	
+	
+/*SUBNAV2 STUFF*/	
+.aboutsubnav2{
+	padding-left: 0px;
+}	
+.on {
+color: #cc0000;
+}
+	
+/*subnav2 links */
+a.subnav2:link, a.subnav2:visited {
+	font-weight: normal;
+	font-size: 10px;
+	text-decoration: none;
+	color: #4583D1;
+	padding-left: 18px;
+	font-style:oblique;
+	}
+
+a.subnav2:hover, a.subnav2:active {
+	text-decoration: none;
+	color: #000;
+	text-align: right;
+	} 
+	
+	
+/*TABLES------------------------------------------/
+	/*table for data */
+table.datatable {
+	border: 0;
+	width: 100%;
+}
+table.datatable td {
+	padding: 0.5em;
+	vertical-align: top;
+	padding-top: 15px;
+}
+table.datatable td.left {
+	width: 130px;
+}
+
+table.datatable td.onethird {
+	width: 33%;
+	line-height: 12px;
+}
+
+table.datatable td.dan{
+line-height: 14px;
+}
+
+	/*table for dan */
+table.dantable {
+	border: 0;
+	width: 100%;
+}
+table.dantable td {
+	padding: 0em;
+	vertical-align: top;
+	padding-top: 0px;
+	line-height: 14px;
+}
+table.dantable td.left {
+	padding-right: 10px;
+	padding-bottom: 10px;
+}
+
+table.dandtable td.lab {
+	width: 125px;
+}
+table.dantable td.labright {
+	width: 500px;
+}
+
+
+table.dantable td.onethird {
+	width: 33%;
+}
+
+p.hmroll{margin-top: 0px; margin-bottom: 4px;}
+
+.small {
+	font-size: 9px;
+}
